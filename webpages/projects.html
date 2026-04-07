@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./src/css/projects.css?v=4" />
+    <script type="module" defer src="./src/static/projects.js?v=41"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="page-name">
+        <button onclick="omitData('undefined')">
+          <i class="fa-solid fa-house"></i>Home
+        </button>
+      </div>
+    </div>
+    <div id="projects">
+      <h3>Projects</h3>
+
+      <template id="project-item">
+        <div class="project-item">
+          <div class="project-details">
+            <div class="project-name"></div>
+            <div class="project-contributors">
+              <i class="fa-solid fa-users"></i>
+            </div>
+          </div>
+          <p class="progress-text"> tasks done out of </p>
+          <div class="progress-bar">
+            <div class="progress-child" style="width: 0%"></div>
+          </div>
+          <button class="project-btn">
+            See more
+            <i class="fa-solid fa-angle-right"></i>
+          </button>
+        </div>
+      </template>
+    </div>
+
+    <div class="project-details-popup hide" id="project-details-popup">
+      <div class="project-details-content" id="project-details-content">
+        <div id="project-details-actions">
+          <button type="button" id="project-details-close">X</button>
+        </div>
+        <div id="project-details-wrapper">
+          <h2>Project Name</h2>
+          <p id="admin">Admin: </p>
+          <p class="progress-text"> total tasks done out of </p>
+          <p id="own-tasks">Assigned Tasks: </p>
+        </div>
+        <p class="contributors-text">Contributors:</p>
+        <div id="project-details-contributors">
+        </div>
+        <div id="project-details-actions">
+          <button type="button" id="leave" class="project-details-delete hide">Leave Project</button>
+          <button type="button" id="delete" class="project-details-delete hide">Delete Project</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
